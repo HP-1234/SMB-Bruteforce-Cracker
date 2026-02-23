@@ -1,0 +1,5 @@
+Karanjeet Toor
+
+This batch file first take in the target IP address, then the target user, and finally the file path to where the
+document containing target passwords is stored. It will then attempt a brute force attack on the account until
+the attack is successful and return the correct password, or will display that the attack failed.
